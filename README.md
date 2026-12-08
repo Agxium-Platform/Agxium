@@ -24,7 +24,7 @@ Use **Issues → New issue → Feature request**. Describe the problem or outcom
 
 ## Send feedback
 
-Use **Issues → New issue → General feedback** to share product, roadmap, documentation, or ecosystem feedback. Open the [issue chooser](https://github.com/Agxium-Corporation/Agxium/issues/new/choose) to get started.
+Use **Issues → New issue → General feedback** to share product, roadmap, documentation, or ecosystem feedback. Open the [issue chooser](https://github.com/Agxium-Platform/Agxium/issues/new/choose) to get started. No GitHub account? Use the [Agxium feedback page](https://feedback.agxium.com) to send a public report; it appears here without your name or contact details. Do not include security or account-specific details there; email support@agxium.com instead.
 
 ## Roadmap and backlog
 
@@ -43,7 +43,7 @@ When engineering work is required, Agxium tracks implementation in the appropria
 
 ## Security
 
-Do **not** report suspected security vulnerabilities as public issues. Submit them through [GitHub private vulnerability reporting](https://github.com/Agxium-Corporation/Agxium/security/advisories/new), and see [SECURITY.md](SECURITY.md) for handling guidance.
+Do **not** report suspected security vulnerabilities as public issues. Submit them through [GitHub private vulnerability reporting](https://github.com/Agxium-Platform/Agxium/security/advisories/new), and see [SECURITY.md](SECURITY.md) for handling guidance.
 
 ## Contributing
 
